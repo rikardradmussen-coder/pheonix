@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Phoenix — Rebuild Your Life After 50</title>
+<meta name="description" content="The Phoenix Rebirth System. 90 days to reclaim your body, confidence, and purpose after divorce. Coaching for men 50+.">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <div class="nav-logo">Project <span>Phoenix</span></div>
+  <ul class="nav-links">
+    <li><a href="#story">My Story</a></li>
+    <li><a href="#system">The System</a></li>
+    <li><a href="#offers">Offers</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#book" class="nav-cta" onclick="openBookingModal()">Book Call</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">For Divorced Men Over 50</div>
+    <h1>
+      Divorced at 50?<br>
+      <span class="gold">Good. Now Build the Man<br>You Were Meant to Be.</span>
+    </h1>
+    <p class="hero-subtitle">
+      The Phoenix Rebirth System — 90 days to reclaim your body, your confidence, and your purpose.
+      No fluff. No therapy. Just disciplined action.
+    </p>
+    <div class="hero-cta-group">
+      <a href="#offers" class="btn-primary">START YOUR REBIRTH →</a>
+      <a href="#story" class="btn-secondary">See My Transformation</a>
+    </div>
+    <div class="hero-trust">
+      <div class="hero-trust-item">
+        <span class="icon">✓</span>
+        <span>Real Transformation</span>
+      </div>
+      <div class="hero-trust-item">
+        <span class="icon">✓</span>
+        <span>30-Day Guarantee</span>
+      </div>
+      <div class="hero-trust-item">
+        <span class="icon">✓</span>
+        <span>Based in Phuket</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="section" id="story">
+  <div class="section-header">
+    <div class="section-label">The Proof</div>
+    <h2>My Transformation</h2>
+    <p>Same man. Different decisions. This is what disciplined action looks like after 50.</p>
+  </div>
+  <div class="ba-section">
+    <div class="ba-container">
+      <div class="ba-card before">
+        <div class="ba-label">BEFORE</div>
+        <div class="ba-image-wrap">
+          <img src="{{ url_for('static', filename='img/before.jpg') }}" alt="Before transformation">
+        </div>
+        <div class="ba-stats">
+          <div class="ba-stat">
+            <span class="ba-stat-value">30kg</span>
+            <span class="ba-stat-label">Overweight</span>
+          </div>
+          <div class="ba-stat">
+            <span class="ba-stat-value">0</span>
+            <span class="ba-stat-label">Energy</span>
+          </div>
+          <div class="ba-stat">
+            <span class="ba-stat-value">Lost</span>
+            <span class="ba-stat-label">Identity</span>
+          </div>
+        </div>
+      </div>
+      <div class="ba-arrow">
+        <div class="ba-arrow-icon">→</div>
+        <div class="ba-arrow-text">2 YEARS<br>OF WORK</div>
+      </div>
+      <div class="ba-card after">
+        <div class="ba-label ba-label-gold">AFTER</div>
+        <div class="ba-image-wrap">
+          <img src="{{ url_for('static', filename='img/after.jpg') }}" alt="After transformation">
+        </div>
+        <div class="ba-stats">
+          <div class="ba-stat">
+            <span class="ba-stat-value gold">Lean</span>
+            <span class="ba-stat-label">Strong</span>
+          </div>
+          <div class="ba-stat">
+            <span class="ba-stat-value gold">High</span>
+            <span class="ba-stat-label">Energy</span>
+          </div>
+          <div class="ba-stat">
+            <span class="ba-stat-value gold">Found</span>
+            <span class="ba-stat-label">Purpose</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY TEXT -->
+<section class="section section-alt">
+  <div class="story-text-full">
+    <div class="story-quote-large">
+      "I was 52, divorced, 30kg overweight, and spiritually bankrupt. I woke up alone in a house that felt like a tomb. I couldn't look at myself in the mirror."
+    </div>
+    <p class="story-para">My kids were grown. My marriage was over. And I had no idea who I was anymore.</p>
+    <p class="story-para">So I made a decision. <span class="highlight">Not a New Year's resolution. Not a promise to a therapist. A real decision.</span></p>
+    <p class="story-para">I moved to Phuket, Thailand. I started walking. Then running. Then lifting. I changed what I ate. I studied mindfulness. I built discipline into every hour of my day.</p>
+    <p class="story-para">Today, I'm fitter than I was at 30. I have a business I believe in. I wake up with energy and purpose. And I help other men do the exact same thing.</p>
+    <p class="story-para highlight-large">If I can do it at 50+, so can you.</p>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section class="section" id="pain">
+  <div class="section-header">
+    <div class="section-label">The Reality</div>
+    <h2>Does This Sound Like You?</h2>
+  </div>
+  <div class="pain-grid">
+    <div class="pain-card animate-on-scroll">
+      <div class="pain-icon">😔</div>
+      <h3>The Morning Dread</h3>
+      <p>You wake up and the first feeling is dread, not excitement. The silence of an empty house hits harder every day.</p>
+    </div>
+    <div class="pain-card animate-on-scroll">
+      <div class="pain-icon">🍔</div>
+      <h3>The Physical Decline</h3>
+      <p>You've gained weight and lost the will to do anything about it. Your energy is gone. Your reflection is a stranger.</p>
+    </div>
+    <div class="pain-card animate-on-scroll">
+      <div class="pain-icon">💔</div>
+      <h3>Shattered Confidence</h3>
+      <p>Your confidence is broken — especially around women. You feel invisible, unwanted, and past your prime.</p>
+    </div>
+    <div class="pain-card animate-on-scroll">
+      <div class="pain-icon">🌫️</div>
+      <h3>Lost Identity</h3>
+      <p>You don't even know what you want anymore. Your dreams died with your marriage. Every day feels like autopilot.</p>
+    </div>
+    <div class="pain-card animate-on-scroll">
+      <div class="pain-icon">📉</div>
+      <h3>Financial Stress</h3>
+      <p>The divorce drained you. You're starting over financially at 50+. The math feels impossible.</p>
+    </div>
+    <div class="pain-card animate-on-scroll">
+      <div class="pain-icon">🚫</div>
+      <h3>Nothing Sticks</h3>
+      <p>You've tried "self-help" books, podcasts, maybe therapy. Nothing changes. You're stuck in the same loop.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION / PILLARS -->
+<section class="section section-alt" id="system">
+  <div class="section-header">
+    <div class="section-label">The Framework</div>
+    <h2>The Phoenix Rebirth System</h2>
+    <p>Not theory. Not motivation porn. A proven 3-pillar system I used to rebuild my own life — now packaged for men ready to do the work.</p>
+  </div>
+  <div class="pillars-grid">
+    <div class="pillar-card animate-on-scroll">
+      <div class="pillar-number">01</div>
+      <div class="pillar-icon">🧠</div>
+      <h3>MINDSET</h3>
+      <p>Break the victim loop. Rebuild your identity from the ground up. Install discipline as your default state — not a struggle.</p>
+      <ul class="pillar-features">
+        <li>Daily mindset protocols</li>
+        <li>Identity reconstruction exercises</li>
+        <li>Accountability systems</li>
+        <li>Meditation & mindfulness training</li>
+      </ul>
+    </div>
+    <div class="pillar-card animate-on-scroll">
+      <div class="pillar-number">02</div>
+      <div class="pillar-icon">💪</div>
+      <h3>BODY</h3>
+      <p>The physical foundation that everything else builds on. Fitness, nutrition, sleep — the non-negotiables that change everything.</p>
+      <ul class="pillar-features">
+        <li>Progressive workout plans</li>
+        <li>Anti-inflammatory meal plans</li>
+        <li>Sleep optimization protocols</li>
+        <li>Supplement & recovery guides</li>
+      </ul>
+    </div>
+    <div class="pillar-card animate-on-scroll">
+      <div class="pillar-number">03</div>
+      <div class="pillar-icon">🎯</div>
+      <h3>PURPOSE</h3>
+      <p>Find your mission. Build income. Create a life you don't need to escape from. Become the man your kids are proud to call Dad.</p>
+      <ul class="pillar-features">
+        <li>Purpose discovery framework</li>
+        <li>Income generation strategies</li>
+        <li>Social skills & dating mastery</li>
+        <li>Legacy-building exercises</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD MAGNET -->
+<section class="optin-section" id="lead-magnet">
+  <div class="optin-box">
+    <div class="section-label">Free Download</div>
+    <h3>The Phoenix Checklist</h3>
+    <p>30 days to rebuild after 50. The exact daily protocol I used to transform my life. No cost. No spam. Just the blueprint.</p>
+    <div class="form-message" id="optin-message"></div>
+    <form id="optin-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="your@email.com" required>
+        </div>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%;">
+        SEND ME THE CHECKLIST →
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- OFFERS / PRICING -->
+<section class="section" id="offers">
+  <div class="section-header">
+    <div class="section-label">Investment</div>
+    <h2>Choose Your Path</h2>
+    <p>Every tier includes the full Phoenix Rebirth system. The difference is speed, support, and accountability.</p>
+  </div>
+  <div class="offers-grid">
+    <div class="offer-card animate-on-scroll">
+      <div class="offer-tier">Self-Paced</div>
+      <h3>The Course</h3>
+      <div class="offer-price">$197</div>
+      <p class="offer-desc">For the self-starter who wants the system and will execute alone.</p>
+      <ul class="offer-features">
+        <li>Full 90-day Phoenix Rebirth system</li>
+        <li>6 video modules + all worksheets</li>
+        <li>Meal plans & workout templates</li>
+        <li>Meditation & mindfulness guides</li>
+        <li>Lifetime access to all updates</li>
+        <li class="muted">No live support</li>
+        <li class="muted">No community access</li>
+      </ul>
+      <button class="btn-primary" style="width:100%;" onclick="openBookingModal('course')">
+        GET STARTED →
+      </button>
+    </div>
+
+    <div class="offer-card featured animate-on-scroll">
+      <div class="offer-badge">Most Popular</div>
+      <div class="offer-tier">Group Coaching</div>
+      <h3>The Brotherhood</h3>
+      <div class="offer-price">$497<span>/month</span></div>
+      <p class="offer-desc">For men who want accountability, community, and live guidance.</p>
+      <ul class="offer-features">
+        <li>Everything in the Course</li>
+        <li>Weekly live group calls</li>
+        <li>Private community access</li>
+        <li>Accountability buddy system</li>
+        <li>Guest expert sessions</li>
+        <li>Direct Q&A with Rikard</li>
+        <li>Cancel anytime</li>
+      </ul>
+      <button class="btn-primary" style="width:100%;" onclick="openBookingModal('group')">
+        JOIN THE GROUP →
+      </button>
+    </div>
+
+    <div class="offer-card animate-on-scroll">
+      <div class="offer-tier">1:1 Coaching</div>
+      <h3>The Transformation</h3>
+      <div class="offer-price">$2,500<span>/month</span></div>
+      <p class="offer-desc">For men who want maximum speed and personalized attention.</p>
+      <ul class="offer-features">
+        <li>4x 60-min private calls/month</li>
+        <li>Custom action plan built for YOU</li>
+        <li>Direct WhatsApp access to Rikard</li>
+        <li>Priority support & check-ins</li>
+        <li>Quarterly Phuket retreat option</li>
+        <li>Everything in Group Coaching</li>
+        <li>3-month minimum commitment</li>
+      </ul>
+      <button class="btn-primary" style="width:100%;" onclick="openBookingModal('coaching')">
+        APPLY NOW →
+      </button>
+    </div>
+
+    <div class="offer-card animate-on-scroll">
+      <div class="offer-tier">Immersion</div>
+      <h3>Phoenix Elite Retreat</h3>
+      <div class="offer-price">$7,500</div>
+      <p class="offer-desc">7-day intensive in Phuket. The ultimate reset button.</p>
+      <ul class="offer-features">
+        <li>7-day intensive in Phuket, Thailand</li>
+        <li>Daily training & nutrition coaching</li>
+        <li>Mindset deep-dive sessions</li>
+        <li>Adventure activities & excursions</li>
+        <li>30-day post-retreat follow-up</li>
+        <li>All meals & accommodation included</li>
+        <li>Airport pickup & dropoff</li>
+      </ul>
+      <button class="btn-primary" style="width:100%;" onclick="openBookingModal('retreat')">
+        RESERVE YOUR SPOT →
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="section section-alt">
+  <div class="guarantee-box animate-on-scroll">
+    <div class="guarantee-icon">🛡️</div>
+    <h3>30-Day Money-Back Guarantee</h3>
+    <p>Show up. Do the work. If you don't feel a real shift in your energy, clarity, and direction within 30 days, I'll refund every cent. No questions. No hard feelings. I'm not here to take your money — I'm here to change your life.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="section-header">
+    <div class="section-label">Get In Touch</div>
+    <h2>Questions? Let's Talk.</h2>
+  </div>
+  <div class="optin-box" style="max-width:600px;">
+    <div class="form-message" id="contact-message"></div>
+    <form id="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="your@email.com" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Subject</label>
+        <input type="text" name="subject" placeholder="What's this about?" required>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea name="message" rows="4" placeholder="Tell me where you are and what you need..." required></textarea>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%;">
+        SEND MESSAGE →
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta" id="book">
+  <h2>Your second life starts now.</h2>
+  <p>Not tomorrow. Not next Monday. Right now. Book a free Phoenix Discovery Call and let's map your rebirth together.</p>
+  <button class="btn-primary" onclick="openBookingModal()">
+    BOOK YOUR FREE CALL →
+  </button>
+  <p style="color:#555;font-size:0.9rem;margin-top:25px;">
+    Or email me directly: <a href="mailto:rikardradmussen@gmail.com" style="color:var(--gold);">rikardradmussen@gmail.com</a>
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-logo">PROJECT PHOENIX</div>
+  <ul class="footer-links">
+    <li><a href="#story">My Story</a></li>
+    <li><a href="#system">The System</a></li>
+    <li><a href="#offers">Offers</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <p>© 2026 Project Phoenix | Rikard Radmussen | Phuket, Thailand</p>
+  <p style="margin-top:8px;">Built for divorced men ready to rebuild.</p>
+</footer>
+
+<!-- BOOKING MODAL -->
+<div class="modal-overlay" id="booking-modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeBookingModal()">&times;</button>
+    <div class="section-label">Discovery Call</div>
+    <h3>Book Your Free Call</h3>
+    <p>Tell me where you are. I'll show you the first step.</p>
+    <div class="form-message" id="booking-message"></div>
+    <form id="booking-form">
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" name="name" placeholder="Your full name" required>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="your@email.com" required>
+      </div>
+      <div class="form-group">
+        <label>Phone (optional)</label>
+        <input type="tel" name="phone" placeholder="+66 ...">
+      </div>
+      <div class="form-group">
+        <label>I'm interested in</label>
+        <select name="tier" id="booking-tier">
+          <option value="discovery">Free Discovery Call</option>
+          <option value="course">Self-Paced Course ($197)</option>
+          <option value="group">Group Coaching ($497/mo)</option>
+          <option value="coaching">1:1 Coaching ($2,500/mo)</option>
+          <option value="retreat">Phoenix Elite Retreat ($7,500)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Preferred Date (optional)</label>
+        <input type="datetime-local" name="preferred_date">
+      </div>
+      <div class="form-group">
+        <label>Message (optional)</label>
+        <textarea name="message" rows="3" placeholder="Tell me your story..."></textarea>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%;">
+        BOOK MY CALL →
+      </button>
+    </form>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
