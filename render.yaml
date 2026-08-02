@@ -35,7 +35,6 @@ services:
         sync: false
       - key: ADMIN_PASSWORD_HASH
         sync: false
-
 databases:
   - name: phoenix-db
     plan: starter
