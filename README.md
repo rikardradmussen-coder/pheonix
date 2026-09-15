@@ -1,3 +1,18 @@
+# 1. Initialize git (if not already done)
+git init
+
+# 2. Add your GitHub repository as the destination
+git remote add origin https://github.com
+
+# 3. Stage all your new automation files
+git add .
+
+# 4. Commit the changes
+git commit -m "feat: add automated Google Play deployment pipeline"
+
+# 5. Push the code live to GitHub
+git branch -M main
+git push -u origin main
 # 🔥 Project Phoenix
 
 **The Phoenix Rebirth System** — A complete Flask web application for Rikard Radmussen's coaching business targeting divorced men over 50.
